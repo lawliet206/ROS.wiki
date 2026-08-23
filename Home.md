@@ -15,10 +15,12 @@
 
 ## 快速链接
 
-- 仓库主页：[github.com/lawliet206/ROS](https://github.com/lawliet206/ROS)
+- 仓库主页：[github.com/lawliet206/ROS](https://github.com/lawliet206/ROS)（[English](https://github.com/lawliet206/ROS/blob/main/README.en.md) / [简体中文](https://github.com/lawliet206/ROS/blob/main/README.md)）
 - 变更记录：[CHANGELOG.md](https://github.com/lawliet206/ROS/blob/main/CHANGELOG.md)
 - 贡献指南：[CONTRIBUTING.md](https://github.com/lawliet206/ROS/blob/main/CONTRIBUTING.md)
+- 行为准则：[CODE_OF_CONDUCT.md](https://github.com/lawliet206/ROS/blob/main/CODE_OF_CONDUCT.md)
 - 安全策略：[SECURITY.md](https://github.com/lawliet206/ROS/blob/main/SECURITY.md)
+- 硬件采购清单：[docs/硬件采购清单.md](https://github.com/lawliet206/ROS/blob/main/docs/硬件采购清单.md)
 - 最新版本：[Releases](https://github.com/lawliet206/ROS/releases)
 
 ## 核心功能一览
